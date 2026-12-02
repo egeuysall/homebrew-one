@@ -4,8 +4,8 @@ class Ai < Formula
   desc "Coding agent for your terminal: a from-scratch code model writes every function, checked in a sandbox"
   homepage "https://one.egeuysal.com"
   url "https://one.egeuysal.com/one-darwin-arm64.tar.gz"
-  version "0.1.1"
-  sha256 "91e43b0427caba283946703425453edcd05cc4bc7d34c879bc5497a84ab641eb"
+  version "0.1.2"
+  sha256 "3255ae1dba05a7ffc405e086835d6c1cecf3377f605c99eb72a1a36dacc90ceb"
   depends_on arch: :arm64
   depends_on :macos
 
